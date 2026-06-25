@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Counter</title>
+    </head>
+    <body>
+        <div class="wrapper">
+            <h1>Counter</h1>
+            <p><span id= "number">000</span></p>
+            <button id="button-start">Start</button>
+            <button id="button-stop">Stop</button>
+            <button id="button-reset">Reset</button>
+        </div>
+        <script>
+            window.onload = function () {
+                var counter = "000";
+                var appendNumber = document.getElementById("number");
+                var buttonStart = document.getElementById("button-start");
+                var buttonStop = document.getElementById("button-stpp");
+                var buttonReset = document.getElementById("button-reset");
+                var Interval;
+
+                buttonStart.onclick = function () {
+                    clearInterval(Interval);
+                    Interval = setInterval(startTimer, 10);
+                }
+                buttonStop.onclick = function () {
+                    clearInterval(Inteval);
+                }
+                buttonReset = function () {
+                    clearInterval(Interval);
+                    counter = "000";
+
+appendNumber.innerHTML = counter;
+                }
+
+                function startTimer() {
+                    counter++;
+
+                    if (counter == 999) {
+                        stop
+                    }
+                }
+            }
+        </script>
+    </body>
+</html>
